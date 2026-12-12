@@ -15,12 +15,12 @@ spec:
     spec:
       containers:
         - name: devops-platform
-          image: agarciafer/devops-platform:v3.0.0
+          image: agarciafer/devops-platform:v3.1.0
           ports:
             - containerPort: 5000
           env:
             - name: APP_VERSION
-              value: "v3.0.0"
+              value: "v3.1.0"
             - name: ENVIRONMENT
               value: "dev" 
           
