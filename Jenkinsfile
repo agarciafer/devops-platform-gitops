@@ -78,6 +78,7 @@ pipeline { // Inicio del pipeline declarativo de Jenkins
 
                         sed -i "s|image: agarciafer/devops-platform:.*|image: agarciafer/devops-platform:${VERSION}|g" ${GITOPS_FILE}
                         sed -i "s|replicas: .*|replicas: ${REPLICAS}|g" ${GITOPS_FILE}
+                        sed -i "/name: APP_VERSION/{n;s|value:.*|value: \"${VERSION}\"|;}" gitops/app/deployment.yaml
 
                         git config user.email "jenkins@local"
                         git config user.name "jenkins"
