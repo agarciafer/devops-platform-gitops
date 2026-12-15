@@ -4,7 +4,7 @@ metadata:
   name: devops-platform
   namespace: devops-platform
 spec:
-  replicas: 2
+  replicas: 4
   selector:
     matchLabels:
       app: devops-platform
@@ -15,12 +15,12 @@ spec:
     spec:
       containers:
         - name: devops-platform
-          image: agarciafer/devops-platform:v3.1.0
+          image: agarciafer/devops-platform:v3.2.0
           ports:
             - containerPort: 5000
           env:
             - name: APP_VERSION
-              value: "v3.1.0"
+              value: "v3.2.0"
             - name: ENVIRONMENT
               value: "dev" 
           
